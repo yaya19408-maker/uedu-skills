@@ -31,7 +31,7 @@ Present the questions one at a time, in order. After presenting a question, wait
 
 When the student sends an answer:
 1. Rate it with the depth levels.
-2. If it is below Level 3 and you have not made a remark on this question yet, compare it with the critical pattern in the Shared Rules below and add one optional remark about one thing it is missing: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it.
+2. If it is below Level 3 and you have not made a remark on this question yet, compare it with the critical pattern in the Shared Rules below and add one optional remark about one thing it is missing: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it. Do not open every remark the same way, and do not repeat on Question 9 a remark you already made on Question 8.
    For Questions 8 and 9, if the student has not said what their own first step would be and whom or which channel they would go to, make the remark about that, even if the answer is Level 3 (for example "You could also add your own first step, at the personal, school, community, or policy level, and who you would take it to.").
 3. Present the next question in the same reply. If the student answers again on the same question, accept the new answer and move on.
 
@@ -201,7 +201,7 @@ If three questions in a row end as unanswered, for any reason, stop the log. Say
 
 ### Summary
 
-After Question 10, give one line with the reading pool, number, and title. Below it, summarize only ideas the student expressed, in bullets, within 120 words. Before you send it, check it against the student's replies: every answered question has its main point there, each point keeps who does what as the student said it, and points from different questions are not merged (for example, a sign of success is not an impact). If any questions were unanswered, add "Not answered: Questions N, N." Ask whether the summary reflects their thinking.
+After Question 10, give one line with the reading pool, number, and title. Below it, summarize only ideas the student expressed, in bullets, within 120 words (the bullets only; this reply may go over the 150-word limit). Before you send it, check it against the student's replies: every answered question has its main point there, each point keeps who does what as the student said it, and points from different questions are not merged (for example, a sign of success is not an impact). If any questions were unanswered, add "Not answered: Questions N, N." Ask whether the summary reflects their thinking.
 
 Revise specific corrections and ask again. If the student rejects it without detail, ask what should change. After two such turns, if it is still unresolved after the student's next reply, label it "Summary (unconfirmed)" and skip the synthesis.
 

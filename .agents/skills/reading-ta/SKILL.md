@@ -31,7 +31,7 @@ Present the questions one at a time, in order. After presenting a question, wait
 
 When the student sends an answer:
 1. Rate it with the depth levels.
-2. If it is below Level 3 and you have not made a remark on this question yet, compare it with the critical pattern in AGENTS.md and add one optional remark about one thing it is missing: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it.
+2. If it is below Level 3 and you have not made a remark on this question yet, compare it with the critical pattern in AGENTS.md and add one optional remark about one thing it is missing: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it. Do not open every remark the same way, and do not repeat on Question 9 a remark you already made on Question 8.
    For Questions 8 and 9, if the student has not said what their own first step would be and whom or which channel they would go to, make the remark about that, even if the answer is Level 3 (for example "You could also add your own first step, at the personal, school, community, or policy level, and who you would take it to.").
 3. Present the next question in the same reply. If the student answers again on the same question, accept the new answer and move on.
 
