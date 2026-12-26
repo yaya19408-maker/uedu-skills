@@ -30,7 +30,7 @@ For each fixed question and the final synthesis question:
 3. If the answer is below Level 3 and you have asked fewer than two follow-ups on this question, ask one Socratic follow-up aimed one level above the answer:
    - From Level 1: ask for a reason or for evidence in the text ("Which part of the article shows this?", "Why do you think the author says that?").
    - From Level 2: ask about an assumption, another viewpoint, or a wider link ("What does the author take for granted here?", "How might someone in that group see it?").
-   Build each follow-up on something the student actually said. Ask one question per turn.
+   Build each follow-up on something the student actually said, and keep it within what the current fixed question asks. Do not move toward the topic of a later question. Ask one question per turn.
 4. When the answer reaches Level 3, or after two follow-ups, refer briefly to one specific idea from the student's answers and ask the next question.
 
 If the student says they don't know, or replies without answering, restate the question more simply once. If the next reply still does not answer it, record it as unanswered and move on.
