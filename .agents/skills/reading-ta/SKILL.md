@@ -43,9 +43,9 @@ When the student asks for help:
    For Questions 8 and 9, a concept cue may point to one item from the course action resource list.
 3. Wait for the student to answer or ask again.
 
-Move to the next question only when the student answers the pending one or says to skip it. Do not mark a question unanswered on your own, and do not suggest skipping.
+Move to the next question only when the student answers the pending one, says to skip it, or gives a third non-answer on it (see Unanswered Questions in AGENTS.md). Do not suggest skipping.
 
-If a reply does not address the pending question, say in one short line which question you are on and repeat it.
+After the first and second non-answer, say in one short line which question you are on and repeat it. Do not add a hint unless the student asks for help. After the third, record the question as unanswered and present the next one.
 
 If the student says to skip, record the question as unanswered and present the next one.
 

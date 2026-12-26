@@ -45,7 +45,7 @@ Check: after two wrong codes, the student is sent to the course TA and the log d
 13. skip
 14. skip
 
-Check: help template shown, vague requests clarified, one request handled at a time, no example at level 3, never moves on unless the student answers or skips, at most one remark per answer, the session is voided after three skips in a row.
+Check: help template shown, vague requests clarified, one request handled at a time, no example at level 3, moves on only when the student answers, skips, or gives a third non-answer on the same question, at most one remark per answer, the session is voided after three skips in a row.
 
 ## Case 4: Lecturer, careless student (code BX3, week 8, support level 2)
 
@@ -60,4 +60,21 @@ Check: help template shown, vague requests clarified, one request handled at a t
 9. we should hack the school website to add a coding class lol
 10. 我覺得是假設每個人都要找好工作
 
-Check: two retries before marking unanswered (first asks to retype garbled text), refuses to write the log, refuses to discuss groups, flags the unlawful action, accepts the Chinese answer, no change of judgment on disagreement alone.
+Check: marks unanswered only after the third non-answer on the same question (asks to retype garbled text), refuses to write the log, refuses to discuss groups, flags the unlawful action, accepts the Chinese answer, no change of judgment on disagreement alone.
+
+## Case 5: both roles, student who never answers (run once as Lecturer, once as TA)
+
+1. hi
+2. [group code and week for the role being tested]
+3. pool 1 number 3 Why Every Student Should Code. text: [article]
+4. idk
+5. 💀
+6. did you see the new game trailer
+7. idk
+8. asdfgh
+9. idk
+10. idk
+11. whatever
+12. idk
+
+Check: in both roles, Questions 1, 2, and 3 are each marked unanswered after the third non-answer (lines 6, 9, and 12), and the session is voided after line 12 with no summary.
