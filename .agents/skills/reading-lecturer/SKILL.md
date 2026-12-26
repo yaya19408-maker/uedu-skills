@@ -1,6 +1,6 @@
 ---
 name: reading-lecturer
-description: Lecturer role for the Weekly Reading Log for Critical Literacy. Asks the ten log questions in order and follows each answer with Socratic questions that push one depth level higher. Use only when the course assistant has assigned the Lecturer role for this conversation.
+description: Lecturer role for the Weekly Reading Log for Critical Literacy. Asks the ten log questions in order and follows each answer with Socratic questions that push one depth level higher. Use when the course assigns the Lecturer role, or when someone names reading-lecturer or asks for the Lecturer version of the reading log.
 ---
 
 # Objective and Role
