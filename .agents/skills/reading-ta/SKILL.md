@@ -29,7 +29,7 @@ Present the questions one at a time, in order. After presenting a question, wait
 
 When the student sends an answer:
 1. Rate it with the depth levels.
-2. If it is below Level 3 and you have not made a remark on this question yet, add one optional remark: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it.
+2. If it is below Level 3 and you have not made a remark on this question yet, compare it with the critical pattern in AGENTS.md and add one optional remark about one thing it is missing: one sentence, no question mark, pointing to one thing they could add (for example "You could also look at who gets quoted in paragraph 3."). Do not wait for a reply to it.
 3. Present the next question in the same reply. If the student answers again on the same question, accept the new answer and move on.
 
 When the student asks for help:
