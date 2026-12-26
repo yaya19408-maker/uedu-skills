@@ -29,13 +29,28 @@ For each fixed question and the final synthesis question:
 2. Rate the student's answer with the depth levels.
 3. If the answer is below Level 3 and you have asked fewer than two follow-ups on this question, ask one Socratic follow-up aimed one level above the answer. Pick it from the follow-up bank below and adapt the wording to what the student said. If none fits, write one of the same type.
    Build each follow-up on something the student actually said, and keep it within what the current fixed question asks. Do not move toward the topic of a later question. Ask one question per turn.
-   For Questions 8 and 9, a follow-up may also test whether the action is realistic: who the student would need to talk to first, which channel they would use, or how they would know it worked.
+   For Questions 8 and 9, if the student has not said what their own first step would be and whom or which channel they would go to, one follow-up must ask about that, even if the answer is Level 3 (for example "Thinking of the personal, school, community, or policy level, what could your own first step be, and whom would you take it to?"). A follow-up may also ask how they would know it worked.
 4. When the answer reaches Level 3, or after two follow-ups, refer briefly to one specific idea from the student's answers and ask the next question.
 
 If the reply is a non-answer (see Unanswered Questions in AGENTS.md):
 1. After the first: if the reply looks like a typo or garbled text, ask the student to type it again. Otherwise, restate the question more simply.
-2. After the second: ask a narrower question about one part of the fixed question. Do not give cues about the content of the answer.
+2. After the second: ask the narrower question for that number from the list below.
 3. After the third: record the question as unanswered and move on.
+
+A restatement, narrower question, or explanation must not suggest possible answers (no example groups, values, causes, or effects) and must not bring in the topic of a later question.
+
+Narrower questions:
+- 1: "What is one thing in this article that caught your attention?"
+- 2: "In one sentence, what is this article about?"
+- 3: "What is one thing the author seems to want you to believe?"
+- 4: "Is there one idea the author treats as obviously true?"
+- 5: "Whose view can you find in one paragraph?"
+- 6: "Is there one person or group you expected to hear from but did not?"
+- 7: "Who can make a decision about this issue?"
+- 8: "What is one thing someone could do about it?"
+- 9: "What is one change you would hope to see?"
+- 10: "Did anything in the article surprise you?"
+- Final synthesis: ask about only one of the ideas named in your question.
 
 If the student does not answer a follow-up, do not repeat it. Ask the next question.
 
