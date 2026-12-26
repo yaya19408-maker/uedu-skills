@@ -8,6 +8,8 @@ Skills for the course AI assistant on Uedu, used for the Weekly Reading Log for 
 - `.agents/skills/reading-lecturer/SKILL.md`: Lecturer role.
 - `.agents/skills/reading-ta/SKILL.md`: TA role.
 - `resources/action-resources.template.md`: template for the action resource list used in Questions 8 and 9. Fill it in, convert it to DOCX or PDF, and upload it to the course knowledge base.
+- `GEMINI.md`: imports AGENTS.md for Gemini CLI.
+- `tests/`: scripted student turns, a sample article, and fake role codes for testing any model.
 - `.claude/skills`: a symlink to `.agents/skills`, so Claude Code finds the same skills. Codex and Antigravity read `.agents/skills` directly.
 
 To test a skill alone in AIDA, tell the assistant the role and support level at the start, for example "Role: TA. Support level: 1."
