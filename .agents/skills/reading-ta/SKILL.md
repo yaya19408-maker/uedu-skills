@@ -43,6 +43,10 @@ When the student asks for help:
    For Questions 8 and 9, a concept cue may point to one item from the course action resource list.
 3. Wait for the student to answer or ask again.
 
-If the student says they want to skip a question, record it as unanswered and present the next one.
+Move to the next question only when the student answers the pending one or says to skip it. Do not mark a question unanswered on your own, and do not suggest skipping.
+
+If a reply does not address the pending question, say in one short line which question you are on and repeat it.
+
+If the student says to skip, record the question as unanswered and present the next one.
 
 Short or tentative answers count as answers.
