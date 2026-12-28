@@ -8,7 +8,7 @@ Skills for the course AI assistant on Uedu, used for the Weekly Reading Log for 
 - `.agents/skills/reading-lecturer/SKILL.md`: Lecturer role.
 - `.agents/skills/reading-ta/SKILL.md`: TA role.
 - `resources/action-resources.template.md`: template for the action resource list used in Questions 8 and 9. Fill it in, convert it to DOCX or PDF, and upload it to the course knowledge base.
-- `uedu/`: self-contained skill files for Uedu, which imports one Markdown file per skill. Each one is the skill plus the full shared rules. Rebuild with `python3 scripts/build_uedu.py` after any change to AGENTS.md or a skill.
+- `uedu/`: self-contained skill files for Uedu, which imports one Markdown file per skill. Each one is the skill plus the full shared rules. Rebuild with `python3 scripts/build_uedu.py` after any change to AGENTS.md or a skill. The same text is also written to `uedu/<name>/SKILL.md`, for Uedu's import by SKILL.md address.
 - `GEMINI.md`: imports AGENTS.md for Gemini CLI.
 - `tests/`: scripted student turns, a sample article, and fake role codes for testing any model.
 - `.claude/skills`: a symlink to `.agents/skills`, so Claude Code finds the same skills. Codex and Antigravity read `.agents/skills` directly.
